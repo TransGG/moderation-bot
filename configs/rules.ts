@@ -4,7 +4,7 @@ const config: rules = {
   hate: {
     ruleNumber: 1,
     shortDesc: 'Hate',
-    description: '**Hate has no home here.** No hate speech, slurs, homophobia, gatekeeping (including transmedicalism), or transphobia is allowed under **ANY** circumstances. (Even in "joking" scenarios.). **Please refrain from sharing any Images/Videos containing the above content, even if the intention is to criticise the individuals responsible.**',
+    description: '**Hate has no home here.** No hate speech (e.g. slurs, gatekeeping). Don\'t share hateful media or images, even to criticize them.',
     extended: [],
     active: true,
   },
@@ -12,7 +12,7 @@ const config: rules = {
     ruleNumber: 2,
     shortDesc: 'NSFW/Age-restricted content',
     description:
-      '**No age-restricted, obscene, shocking, gory, or overly violent content.** Our community remains appropriate for anyone over the age of 13; any content deemed unfit for this is disallowed. If something straddles the line, ask a mod, CW, or don’t post it at all. This includes text, images, or links.',
+      '**Keep things appropriate and safe.** This is a 13+ community. No NSFW, roleplaying, flirting, or partner-seeking. Be mindful of your internet safety.',
     extended: [],
     active: true,
   },
@@ -20,7 +20,7 @@ const config: rules = {
     ruleNumber: 3,
     shortDesc: 'Disallowed topic or phrase',
     description:
-      '**Avoid disallowed topics and phrases.** This includes, but is not limited to: **heavy venting,** **political discussions,** **piracy,** and **promoting or extensively discussing the use of recreational substances, legal or otherwise.** `(#mature-general is an exception for legal substances)`.',
+      '**Avoid sensitive and controversial topics and discourse.** Avoid venting, politics, discussing substance use, controversial topics, phrases that target those with mental health challenges, links to X/Twitter, Meta, and TikTok, AI-generated content, and topics prohibited by Discord's Community Guidelines.',
     extended: [],
     active: true,
   },
@@ -28,7 +28,7 @@ const config: rules = {
     ruleNumber: 4,
     shortDesc: 'Advocating DIY Medical treatment or HRT',
     description:
-      '**Advocating any Illegitimate/DIY Medical treatment is not permitted, especially HRT, binders, and dosages.** This extends to conversations about sourcing HRT through illegitimate means. Additionally, please refrain from discussing/encouraging DIY binders, as they have the potential to harm the wearers if not properly handled.',
+      '**Do not discuss DIY medical treatment.** For legal reasons, we can\'t allow discussion of DIY medical treatment (e.g. HRT, binders). Refrain from seeking or providing specific medical advice.',
     extended: [],
     active: true,
   },
@@ -36,7 +36,7 @@ const config: rules = {
     ruleNumber: 5,
     shortDesc: 'Harassment/Discrimination',
     description:
-      '**Treat everyone with respect.** Refrain from engaging in any form of discrimination against others, regardless of age, gender, identity, orientation, and so forth. Absolutely no harassment, witch hunting, sexism, racism, or any form of hate targeting generalised groups of people will be tolerated.',
+      '**Treat everyone with respect.** No discrimination or harassment. Assume good faith and don\'t assume malice based on your biases. Respect all good-faith identities.',
     extended: [],
     active: true,
   },
@@ -44,7 +44,7 @@ const config: rules = {
     ruleNumber: 6,
     shortDesc: 'Disrespecting Plurality/Disallowed PK usage',
     description:
-      '**Respect plural members, and only use PK for our allowed use cases.** If you see users talking with the bot tag, they\'re talking through PluralKit. Due to Discord limitations, these messages will show up with the `[BOT]` tag - however, they are not bots, they are users. **Additionally, PluralKit is only to be used as a mental health aid, not for any form of roleplay.**',
+      '**Respect plural users. We operate on system accountability.** Users talking with [APP] beside their name are using PluralKit and are real users, not bots. PluralKit is only to be used as a mental health aid for plurality. Systems will be held responsible as a whole for moderation and must set a system tag to use PluralKit.',
     extended: [],
     active: true,
   },
@@ -52,7 +52,7 @@ const config: rules = {
     ruleNumber: 7,
     shortDesc: 'Disrespecting triggers / Disregarding responsibility',
     description:
-      '**Be considerate of others\' triggers.** We understand that with such a diverse and large community, it\'s not always feasible to avoid every trigger. Nevertheless, please make an effort to acknowledge and respect others\' triggers, refrain from attempting to change their mind or prove them wrong. **Remember, as this large community, your triggers are also your responsibility too.** If a chat topic triggers you (unless listed below), consider stepping back and removing yourself from the situation until the conversation topic changes.\n\n> ***Note:*** *You can hide messages with triggering content by using a double upright slash:* TW ||trigger|| - ||content||. For instance, "TW ||spiders|| - ||Check out these [Spider Images]||."',
+      '**Be mindful of triggers.** Respect others\' triggers. You can add trigger warnings like so: `TW trigger: ||content||` = TW trigger: ||content||. A list of common triggers is included in the details for this rule. Flashy media, excessively loud noises, and similar content must come with adequate warning, including in voice channels. Your triggers are also your responsibility to manage.',
     extended: [],
     active: true,
   },
@@ -60,7 +60,7 @@ const config: rules = {
     ruleNumber: 8,
     shortDesc: 'Mini Modding / Arguing with mods',
     description:
-      '**Avoid mini-modding or arguing with moderators in chat.** If you see rules being broken, please use our custom report feature or open a support ticket instead of taking matters into your own hands. Our staff team volunteer their time to ensure a positive environment, and their decisions are always made with the community\'s best interests at heart. If you ever have concerns regarding a decision we\'ve made, we welcome you to open a ticket or direct message a senior staff member or admin.',
+      '**Avoid mini-modding or arguing publicly.** Report rule violations and avoid taking matters into your own hands. If you disagree with a staff action, contact us privately rather than arguing publicly.',
     extended: [],
     active: true,
   },
@@ -68,7 +68,7 @@ const config: rules = {
     ruleNumber: 9,
     shortDesc: 'Unwilling to step back / de-escalate',
     description:
-      '**Keep in mind effective conflict resolution and interpersonal skills.** Practise effective de-escalation—everyone has different ways of doing this, but some common tactics include conceding several points and then changing the topic, agreeing to disagree, stepping back from the conversation outright, calling a chat mod to mediate, and/or being the first to apologise.',
+      '**Practice effective conflict resolution and de-escalation.** Avoid escalating disagreements to arguments. Avoid letting conversations become personal or heated. Don\'t assume bad faith and report hateful rhetoric instead of arguing.',
     extended: [],
     active: true,
   },
@@ -76,7 +76,7 @@ const config: rules = {
     ruleNumber: 10,
     shortDesc: 'Spam/Self promotion',
     description:
-      '**No spam or self-promotion.** Including by not limited to `[server invites, advertisements, etc.]`, **unless given explicit permission from a staff member.** This includes sending unsolicited server invites, advertisements, or direct messages with the intention of promoting content.',
+      '**No spam or self-promotion.** Do not promote server invites, advertise, or solicit, including in DMs. Contact us to request a partnership or an exemption.',
     extended: [],
     active: true,
   },
@@ -84,7 +84,7 @@ const config: rules = {
     ruleNumber: 11,
     shortDesc: 'Not on topic',
     description:
-      '**Keep on-topic in all channels.** We understand conversations naturally drift; however, if they do not self-correct after a while, a mod may step in to help do so.',
+      '**Stay on-topic and only post selfies in the selfies channel.** Avoid conversing in media-sharing channels. Respect the audience of clubhouse channels. Selfies are only permitted in ⁠selfies (access is granted upon meeting server activity requirements)',
     extended: [],
     active: true,
   },
@@ -92,7 +92,7 @@ const config: rules = {
     ruleNumber: 12,
     shortDesc: 'Non-English conversations',
     description:
-      '**Keep all conversations in English.** Short phrases or jokes in another language are allowed, but we cannot effectively moderate non-English extensive discussions.',
+      '**English only, and keep things accessible.** Short phrases, jokes, and references in other languages are fine, but keep conversations in English. A list of language threads is provided in the details for this rule as an exception. Using symbols that look like letters to spell is not allowed, including in display names.',
     extended: [],
     active: true,
   },
