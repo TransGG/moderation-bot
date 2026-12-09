@@ -37,7 +37,7 @@ export default new ResponsiveSlashCommandSubcommandBuilder()
       return;
     }
 
-    const member = interaction.options.getmember('user');
+    const member = interaction.options.getMember('user');
     const user = member.user || interaction.options.getUser('user', true);
 
     if (!member) {

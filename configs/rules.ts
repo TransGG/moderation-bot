@@ -20,7 +20,7 @@ const config: rules = {
     ruleNumber: 3,
     shortDesc: 'Disallowed topic or phrase',
     description:
-      '**Avoid sensitive and controversial topics and discourse.** Avoid venting, politics, discussing substance use, controversial topics, phrases that target those with mental health challenges, links to X/Twitter, Meta, and TikTok, AI-generated content, and topics prohibited by Discord's Community Guidelines.',
+      '**Avoid sensitive and controversial topics and discourse.** Avoid venting, politics, discussing substance use, controversial topics, phrases that target those with mental health challenges, links to X/Twitter, Meta, and TikTok, AI-generated content, and topics prohibited by Discord\'s Community Guidelines.',
     extended: [],
     active: true,
   },
