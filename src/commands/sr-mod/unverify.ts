@@ -45,14 +45,14 @@ export default new ResponsiveSlashCommandSubcommandBuilder()
       return;
     }
 
-    if (!SNOWFLAKE_MAP.Verified_Roles.length || !SNOWFLAKE_MAP.Verified_Roles.some(role => member.roles.resolve(role))) {
+    if (!SNOWFLAKE_MAP.Verified_Roles.length || !SNOWFLAKE_MAP.Verified_Roles.some(role => (<GuildMemberRoleManager>member.roles).resolve(role))) {
       await interaction.followUp({ content: 'This user is not verified.', ephemeral: true });
       return;
     }
 
     const reason = interaction.options.getString('reason', true);
 
-    await member.roles.remove(SNOWFLAKE_MAP.Verified_Roles, reason).catch((error) => {
+    await (<GuildMemberRoleManager>member.roles).remove(SNOWFLAKE_MAP.Verified_Roles, reason).catch((error) => {
       interaction.followUp('Failed to unverify user. Please check the console logs.');
       console.error(chalk.redBright(error));
       return;
