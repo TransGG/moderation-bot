@@ -6,5 +6,6 @@ export default new ResponsiveSlashCommandBuilder()
   .setDescription('Senior Moderator commands')
   .setDefaultMemberPermissions('0')
   .setDMPermission(false)
-  .addSubcommand((await import(t`./sr-mod/unban.js`)).default);
+  .addSubcommand((await import(t`./sr-mod/unban.js`)).default)
+  .addSubcommand((await import(t`./sr-mod/unverify.js`)).default);
 

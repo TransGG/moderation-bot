@@ -13,6 +13,7 @@ import purgeLogs from './embeds/purgeLogs.js';
 import toggleLog from './embeds/toggleLog.js';
 import toggleLogNotice from './embeds/toggleLogNotice.js';
 import unbanNotice from './embeds/unbanNotice.js';
+import unverifyNotice from './embeds/unverifyNotice.js';
 
 const EMBEDS = {
   messageReport,
@@ -27,6 +28,7 @@ const EMBEDS = {
   toggleLog,
   toggleLogNotice,
   unbanNotice,
+  unverifyNotice,
 };
 
 // TODO: a more centralised way to reload?
